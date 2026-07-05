@@ -1,0 +1,4 @@
+# Ignorar archivos personales para no subirlos accidentalmente
+# Si tienes algún archivo de respaldo o backup, añádelo aquí
+backup/
+*.log
